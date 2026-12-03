@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Codi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Codi, el asistente animado de CODE ATD: expresiones, mensajes y comportamiento propio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/codi.css">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+
+<main class="site" id="site">
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="codeatd, inicio">
+        <svg viewBox="-30 -30 60 60" aria-hidden="true"><path d="M-14 -15 Q-18 -15 -18 -11 L-18 -4 Q-18 0 -22 0 Q-18 0 -18 4 L-18 11 Q-18 15 -14 15 M14 -15 Q18 -15 18 -11 L18 -4 Q18 0 22 0 Q18 0 18 4 L18 11 Q18 15 14 15" fill="none" stroke="#f1bd19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 9 L4 -9" stroke="#fef8e8" stroke-width="3.4" stroke-linecap="round"/></svg>
+        codeatd
+      </a>
+      <nav class="nav__links" aria-label="Secciones">
+        <a href="#stack" data-codi="nav-stack">Stack</a>
+        <a href="#proyectos" data-codi="nav-proyectos">Proyectos</a>
+        <a href="#contacto" data-codi="nav-contacto">Contacto</a>
+      </nav>
+      <button class="panel-toggle" id="panelToggle" type="button" aria-controls="panel" aria-expanded="true">Panel</button>
+    </header>
+
+    <div class="hero" id="top">
+      <div>
+        <div class="eyebrow">Ing. de Sistemas · Web &amp; Móvil</div>
+        <h1>Construyo software que se ve <em>tan bien</em> como funciona.</h1>
+        <p class="lead">Soy Adolfo, de CODE ATD. Hago sitios, apps y automatizaciones con WordPress, Vue, React, Astro, Flutter y n8n. Y sí, el de la esquina es Codi.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#proyectos" data-codi="cta-proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto" data-codi="cta-contacto">Contacto</a>
+        </div>
+      </div>
+      <div class="term" aria-label="Lo que Codi está pensando">
+        <div class="term__bar"><i></i><i></i><i></i><span>codi@codeatd:~ cerebro.log</span></div>
+        <div class="term__body" id="term" aria-live="off"></div>
+      </div>
+    </div>
+
+    <section id="stack" data-codi-section="stack">
+      <div class="eyebrow">Stack</div>
+      <h2>Herramientas con las que trabajo</h2>
+      <p class="section-lead">Pasa el mouse por cada una. Codi tiene opinión sobre todas.</p>
+      <ul class="chips">
+        <li class="chip" data-codi="stack-wordpress">WordPress</li>
+        <li class="chip" data-codi="stack-vue">Vue</li>
+        <li class="chip" data-codi="stack-react">React</li>
+        <li class="chip" data-codi="stack-astro">Astro</li>
+        <li class="chip" data-codi="stack-flutter">Flutter</li>
+        <li class="chip" data-codi="stack-n8n">n8n</li>
+      </ul>
+    </section>
+
+    <section id="proyectos" data-codi-section="proyectos">
+      <div class="eyebrow">Proyectos</div>
+      <h2>Trabajo reciente</h2>
+      <p class="section-lead">Tarjetas de ejemplo para la demo. En tu portfolio van tus proyectos reales.</p>
+      <div class="cards">
+        <article class="card" data-codi="proyecto-1">
+          <div class="card__art"><code>&lt;Landing /&gt;</code></div>
+          <div class="card__body"><span class="card__tag">Web</span><h3 class="card__title">Landing de evento</h3><p class="card__desc">Página de lanzamiento con registro y cuenta regresiva.</p></div>
+        </article>
+        <article class="card" data-codi="proyecto-2">
+          <div class="card__art"><code>expo start</code></div>
+          <div class="card__body"><span class="card__tag">Móvil</span><h3 class="card__title">App con React Native</h3><p class="card__desc">App multiplataforma construida con Expo.</p></div>
+        </article>
+        <article class="card" data-codi="proyecto-3">
+          <div class="card__art"><code>{ n8n }</code></div>
+          <div class="card__body"><span class="card__tag">Automatización</span><h3 class="card__title">Bot con n8n</h3><p class="card__desc">Flujos que responden mensajes y conectan servicios.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" data-codi-section="contacto">
+      <div class="eyebrow">Contacto</div>
+      <h2>¿Construimos algo?</h2>
+      <p class="section-lead">Escribe aquí y mira cómo reacciona Codi. Es una demo: el mensaje no se envía.</p>
+      <form class="form" data-codi-form>
+        <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre"></div>
+        <div class="field"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" rows="4" placeholder="Cuéntame tu idea"></textarea></div>
+        <div><button class="btn btn--primary" type="submit">Enviar mensaje</button></div>
+      </form>
+    </section>
+
+    <footer class="footer" data-codi="footer">
+      <span>© 2026 CODE ATD · @codeatd</span>
+      <span>Codi v1.0 · hecho con SVG + JS</span>
+    </footer>
+  </div>
+</main>
+
+<aside class="panel" id="panel" aria-label="Panel de control de Codi">
+  <div class="panel__head">
+    <h2 class="panel__title">Panel de Codi<small>expresiones · escenas · cerebro</small></h2>
+    <button class="icon-btn panel__close" id="panelClose" type="button" aria-label="Cerrar panel">✕</button>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Estado</div>
+    <dl class="status">
+      <dt>cara</dt><dd><span class="pill" id="stExpr">feliz</span></dd>
+      <dt>energía</dt><dd><div class="meter"><i id="stEnergy" style="width:70%"></i></div></dd>
+      <dt>ánimo</dt><dd><div class="meter meter--mood"><i id="stMood" style="width:70%"></i></div></dd>
+      <dt>ahora</dt><dd id="stNow">despierto</dd>
+    </dl>
+  </div>
+
+  <div class="p-sec">
+    <div class="row">
+      <label class="switch" for="conciencia"><input type="checkbox" id="conciencia" checked> Conciencia</label>
+      <div class="seg" role="group" aria-label="Vista">
+        <button type="button" id="vCorner" aria-pressed="true">Esquina</button>
+        <button type="button" id="vStage" aria-pressed="false">Escenario</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Expresiones originales</div>
+    <div class="faces" id="facesBase"></div>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Expresiones dev</div>
+    <div class="faces" id="facesDev"></div>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Escenas</div>
+    <div class="scenes" id="scenes"></div>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Para redes</div>
+    <button class="btn btn--primary show-btn" id="showBtn" type="button">Reproducir modo show</button>
+    <p class="hint"><kbd>H</kbd> oculta el panel · <kbd>S</kbd> modo show · <kbd>Esc</kbd> salir</p>
+  </div>
+
+  <div class="p-sec">
+    <div class="p-label">Bitácora del cerebro</div>
+    <ol class="log" id="log"></ol>
+  </div>
+</aside>
+
+<button class="btn btn--ghost stage-exit" id="stageExit" type="button">Salir del escenario</button>
+
+<script src="js/expressions.js"></script>
+<script src="js/messages.js"></script>
+<script src="js/codi.js"></script>
+<script src="js/brain.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>
